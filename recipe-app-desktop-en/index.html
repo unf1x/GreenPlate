@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>GreenPlate Desktop</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="desktop-app">
+      <aside class="sidebar">
+        <button class="brand" id="brand-home" type="button">
+          <div class="brand-logo">🍃</div>
+          <div>
+            <h1>GreenPlate</h1>
+            <p>Your desktop recipe companion</p>
+          </div>
+        </button>
+
+        <nav class="side-nav">
+          <button class="nav-item active" data-tab="overview">Home</button>
+          <button class="nav-item" data-tab="catalog">Recipes</button>
+          <button class="nav-item" data-tab="saved">Favorites</button>
+          <button class="nav-item" data-tab="shopping">Shopping List</button>
+          <button class="nav-item" data-tab="profile">Profile</button>
+        </nav>
+
+        <div class="side-card">
+          <h3>Cook time filter</h3>
+          <div class="chip-list">
+            <button class="chip active" data-time-filter="all">All</button>
+            <button class="chip" data-time-filter="15">Up to 15 min</button>
+            <button class="chip" data-time-filter="30">Up to 30 min</button>
+            <button class="chip" data-time-filter="45">Up to 45 min</button>
+            <button class="chip" data-time-filter="60">Up to 1 hour</button>
+          </div>
+        </div>
+
+        <div class="side-card soft" id="sidebar-goal"></div>
+      </aside>
+
+      <main class="main-area">
+        <header class="topbar">
+          <label class="search-box">
+            <span>⌕</span>
+            <input id="global-search" type="text" placeholder="Search recipes, ingredients, or tags" />
+          </label>
+
+          <div class="top-actions">
+            <button class="ghost-btn" data-tab-shortcut="overview">Home</button>
+            <button class="ghost-btn" data-tab-shortcut="saved">Favorites</button>
+            <button class="ghost-btn" data-tab-shortcut="shopping">Shopping List</button>
+            <button class="ghost-btn" id="random-recipe">Random Recipe</button>
+            <button class="user-badge" id="user-badge" title="Open profile"></button>
+          </div>
+        </header>
+
+        <section id="view"></section>
+      </main>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
