@@ -285,7 +285,7 @@ const categories = [
 ];
 
 const profile = {
-  name: 'Anna Kovaleva',
+  name: 'Emily Smith',
   initials: 'AK',
   role: 'Home cook • Saint Petersburg',
   goal: 'This week: 5 quick dinners, 2 healthy lunches, and 1 dessert for the weekend.',
